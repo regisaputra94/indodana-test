@@ -2,6 +2,7 @@
 Resource    ../Libraries/routes.robot
 
 *** Variables ***
+${registrationTitle_registerPage}             //h1[normalize-space()="Daftar"]
 ${PHONE}            //input[@id='mobilePhone']
 ${EMAIL}            //input[@id='email']
 ${FIRSTNAME}        //input[@id='firstName']
@@ -24,7 +25,7 @@ Fill Registration Form
     Fill Text    ${EMAIL}        testuser@mail.com
     Fill Text    ${FIRSTNAME}    John
     Fill Text    ${LASTNAME}     Doe
-    # Disini terkadang checkbox captchanya muncul tapi tidak mengetahui kondisinya, jadi untuk validasinya tidak saya pasang
+    # Captcha not included in this test, so we will skip it, but in real scenario, we need to handle captcha as well.
 
 Submit Form
     [Documentation]         Keyword untuk mengklik button daftar
@@ -41,3 +42,8 @@ Validate Alert Error Appear
     [Documentation]         Keyword untuk memastikan page sudah berubah
     Wait For Elements State    ${ALERT_ERROR}    visible    10s
     Log     ❌ Registration failed
+
+Validate User Already In Registration Page
+    [Documentation]         Keyword untuk memastikan user sudah berada di halaman registration
+    Wait For Elements State    ${registrationTitle_registerPage}    visible    10s
+    Log     ✅ User already in registration page.

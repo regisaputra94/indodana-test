@@ -1,6 +1,6 @@
 *** Variables ***
 ${BROWSER}                  chromium
-${URL}                      https://www.cermati.com/gabung
+${URL}                      https://www.cermati.com/
 ${HEADLESS}                 False
 ${SCREENSHOT_PATH}          Reports/screenshot.png
 
@@ -11,10 +11,3 @@ ${DELAY}                    0.2
 ${URL_BLANK}                about:blank
 ${DEFAULT_TEST_TIMEOUT}     4 minutes
 ${LONG_TEST_TIMEOUT}        9 minutes
-
-
-
-
-
-
-

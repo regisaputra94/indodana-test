@@ -21,4 +21,4 @@ Generate Random Phone
     [Documentation]     Keyword untuk generate random phone number
     ${rand}=    Generate Random String    8    [NUMBERS]
     ${phone}=   Set Variable    0812${rand}
-    [Return]    ${phone}
+    RETURN    ${phone}

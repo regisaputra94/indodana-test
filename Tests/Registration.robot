@@ -8,7 +8,9 @@ Test Teardown               base.End Testing
 Scenario - Registration New Member Cermati
     [Documentation]            Spreadsheet: link_url_scenario
     [Tags]                     registration       positive
-
+    
+    Navigate To Registration Menu
+    Validate User Already In Registration Page
     Fill Registration Form
     Submit Form
     Validate Registration Already Submited
@@ -17,7 +19,9 @@ Scenario - Registration New Member Cermati
 Scenario - Registration Exists Member Cermati
     [Documentation]            Spreadsheet: link_url_scenario
     [Tags]                     registration       negative
-
+    
+    Navigate To Registration Menu
+    Validate User Already In Registration Page
     Fill Registration Form      081211528061
     Submit Form
     Validate Alert Error Appear

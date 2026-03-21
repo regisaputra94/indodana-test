@@ -12,4 +12,6 @@ Resource            base.robot
 Resource            ../Properties/data.robot
 
 ## Page Objects
+Resource            ../Pages/Homepage.robot
 Resource            ../Pages/RegistrationPage.robot
+Resource            ../Pages/LoginPage.robot
